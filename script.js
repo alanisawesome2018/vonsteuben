@@ -1,6 +1,5 @@
-// TODO: set this to the inbox that should receive consultation requests.
-// Until it is set, the form tells visitors it is not connected yet.
-const CONTACT_EMAIL = "";
+// Inbox that receives consultation requests.
+const CONTACT_EMAIL = "joey@vonsteubengroup.com";
 
 const toggle = document.querySelector(".nav-toggle");
 const nav = document.getElementById("nav");
